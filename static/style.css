@@ -1,0 +1,194 @@
+body{
+margin:0;
+font-family:'Inter',sans-serif;
+background:#ffffff;
+color:#0f172a;
+line-height:1.7;
+}
+
+/* CONTAINER */
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:0 20px;
+}
+
+
+.narrow{
+max-width:720px;
+}
+
+/* NAV */
+
+.nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+background:white;
+border-bottom:1px solid #e2e8f0;
+z-index:1000;
+}
+
+
+.nav-inner{
+display:flex;
+justify-content:space-between;
+align-items:center;
+height:70px;
+}
+
+.logo{
+font-weight:600;
+font-size:18px;
+color:#2563eb;
+}
+
+nav a{
+margin-left:28px;
+text-decoration:none;
+color:#475569;
+font-weight:500;
+}
+
+nav a:hover{
+color:#7c3aed;
+}
+
+/* HERO */
+
+.hero{
+padding:140px 0 90px;
+background:linear-gradient(120deg,#2563eb,#7c3aed);
+color:white;
+}
+
+.hero .container{
+max-width:1000px;
+}
+
+
+
+.hero h1{
+font-size:48px;
+max-width:700px;
+}
+
+.hero p{
+max-width:600px;
+margin-top:18px;
+font-size:18px;
+opacity:.95;
+}
+
+/* BUTTON */
+
+.btn-primary{
+display:inline-block;
+margin-top:28px;
+padding:14px 28px;
+background:white;
+color:#2563eb;
+border-radius:8px;
+text-decoration:none;
+font-weight:600;
+transition:.25s;
+}
+
+.btn-primary:hover{
+transform:translateY(-3px);
+box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* SECTIONS */
+
+.section{
+padding:90px 0;
+}
+
+.section-soft{
+background:linear-gradient(180deg,#f8fafc,#eef2ff);
+}
+
+/* GRID */
+
+.card-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+/* CARDS */
+
+.skill-card,
+.project-card{
+background:white;
+padding:32px;
+border-radius:14px;
+box-shadow:0 15px 40px rgba(0,0,0,0.05);
+transition:.3s;
+}
+
+.skill-card:hover,
+.project-card:hover{
+transform:translateY(-6px);
+box-shadow:0 25px 60px rgba(0,0,0,0.12);
+}
+
+/* FOOTER */
+
+.footer{
+padding:40px;
+text-align:center;
+background:#020617;
+color:white;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.desktop-menu{
+display:none;
+}
+
+.hamburger{
+display:block;
+}
+
+.hero{
+padding:120px 0 70px;
+}
+
+.hero h1{
+font-size:34px;
+}
+
+.section{
+padding:70px 0;
+}
+
+}
+
+
+/* MOBILE MENU PANEL */
+
+.mobile-menu{
+display:none;
+flex-direction:column;
+background:white;
+border-bottom:1px solid #eee;
+}
+
+.mobile-menu a{
+padding:16px 24px;
+border-top:1px solid #eee;
+text-decoration:none;
+color:#334155;
+}
+
+.mobile-menu.show{
+display:flex;
+}

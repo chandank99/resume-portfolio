@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Chandan Singh | Cloud & DevOps Engineer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<script>
+function toggleMenu(){
+const menu = document.getElementById("mobileMenu");
+menu.classList.toggle("show");
+}
+</script>
+
+
+<body>
+
+<header class="nav">
+<div class="container nav-inner">
+
+<a href="#home" class="logo">Chandan Singh</a>
+
+<nav class="desktop-menu">
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hamburger" onclick="toggleMenu()">
+☰
+</div>
+
+</div>
+
+<div id="mobileMenu" class="mobile-menu">
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+
+</header>
+
+
+<!-- HERO -->
+<section id="home" class="hero">
+<div class="container">
+
+<h1>Cloud & DevOps Engineer</h1>
+
+<p>
+Helping organizations build scalable cloud platforms,
+automate infrastructure, and run highly reliable production systems.
+</p>
+
+<a href="{{ url_for('static', filename='Resume_Chandan_Singh.pdf') }}" download class="btn-primary">
+Download Resume
+</a>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+<div class="container narrow">
+
+<h2>About Me</h2>
+
+<p>
+Cloud and DevOps Engineer with strong experience in telecom production
+systems, cloud infrastructure automation, and container orchestration.
+Focused on reliability, performance optimization, and scalable architecture.
+</p>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section section-soft">
+<div class="container">
+
+<h2>Technical Expertise</h2>
+
+<div class="card-grid">
+
+<div class="skill-card">
+<h3>Cloud Platforms</h3>
+<p>AWS, Networking, IAM, VPC, Load Balancing</p>
+</div>
+
+<div class="skill-card">
+<h3>Containers</h3>
+<p>Docker, Kubernetes, Helm, Container Security</p>
+</div>
+
+<div class="skill-card">
+<h3>Infrastructure Automation</h3>
+<p>Terraform, Python Automation, Bash Scripting</p>
+</div>
+
+<div class="skill-card">
+<h3>Monitoring & Reliability</h3>
+<p>Prometheus, Grafana, Production Incident Handling</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+<div class="container">
+
+<h2>Key Work</h2>
+
+<div class="card-grid">
+
+<div class="project-card">
+<h3>Cloud Infrastructure Automation</h3>
+<p>
+Automated infrastructure provisioning and deployment pipelines
+for production environments.
+</p>
+</div>
+
+<div class="project-card">
+<h3>Kubernetes Monitoring Platform</h3>
+<p>
+Designed monitoring dashboards and alert workflows for
+mission-critical production clusters.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section section-soft">
+<div class="container narrow">
+
+<h2>Contact</h2>
+<p>Email: chandanksingh295@gmail.com</p>
+<p>LinkedIn: linkedin.com/in/chandansingh295</p>
+
+</div>
+</section>
+
+<footer class="footer">
+© 2026 Chandan Singh
+</footer>
+
+</body>
+</html>
